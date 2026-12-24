@@ -4,7 +4,6 @@ import nextTs from "eslint-config-next/typescript";
 import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
-
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
